@@ -1,0 +1,8 @@
+{
+  "_note": "Copy to recordings_local.json (or point EYE_RECORDING_MAP to it) and fill in your own recordings. Do not commit the filled-in file.",
+  "recordings": {
+    "O1-T1": ["<prolab export key, file export_<key>.pkl>", "<raw Glasses 3 folder, relative to RAW_ROOT>"],
+    "O1-T2": ["...", "..."]
+  },
+  "lowq_folder": "<raw folder whose data-loss pattern is replayed in the missing-data tests>"
+}
